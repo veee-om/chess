@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pass &amp; Play Chess</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="game-panel">
+      <div class="panel-heading">
+        <div>
+          <p class="eyebrow">Pass &amp; Play</p>
+          <h1>Chess</h1>
+        </div>
+        <button id="restartButton" class="restart-button" type="button">Restart Game</button>
+      </div>
+
+      <div class="status-strip">
+        <div class="status-card">
+          <span class="label">Turn</span>
+          <strong id="turnDisplay">White</strong>
+        </div>
+        <div class="status-card">
+          <span class="label">State</span>
+          <strong id="stateDisplay">White to move</strong>
+        </div>
+      </div>
+
+      <div class="board-frame">
+        <div class="board-labels board-labels-top" id="topFiles"></div>
+        <div class="board-with-ranks">
+          <div class="board-labels board-labels-left" id="leftRanks"></div>
+          <div id="board" class="board" aria-label="Chess board"></div>
+          <div class="board-labels board-labels-right" id="rightRanks"></div>
+        </div>
+        <div class="board-labels board-labels-bottom" id="bottomFiles"></div>
+      </div>
+    </section>
+
+    <aside class="info-panel">
+      <section class="info-card">
+        <h2>Game Info</h2>
+        <p id="messageDisplay" class="message-display">Select a piece to begin.</p>
+        <p class="helper-text">Legal moves are highlighted. Kings cannot move into check, and castling is fully supported.</p>
+      </section>
+
+      <section class="info-card">
+        <h2>Captured Pieces</h2>
+        <div class="captures-grid">
+          <div>
+            <h3>White Captured</h3>
+            <div id="whiteCaptures" class="capture-row">None</div>
+          </div>
+          <div>
+            <h3>Black Captured</h3>
+            <div id="blackCaptures" class="capture-row">None</div>
+          </div>
+        </div>
+      </section>
+    </aside>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
