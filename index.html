@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Pass &amp; Play Chess</title>
+  <title>Vyom ki Chess</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -11,8 +11,8 @@
     <section class="game-panel">
       <div class="panel-heading">
         <div>
-          <p class="eyebrow">Pass &amp; Play</p>
-          <h1>Chess</h1>
+          <p class="eyebrow">Pass &amp; Play Chess</p>
+          <h1>Vyom ki Chess</h1>
         </div>
         <button id="restartButton" class="restart-button" type="button">Restart Game</button>
       </div>
@@ -29,6 +29,10 @@
       </div>
 
       <div class="board-frame">
+        <div class="board-meta">
+          <span>White at bottom</span>
+          <span>Classic rules enabled</span>
+        </div>
         <div class="board-labels board-labels-top" id="topFiles"></div>
         <div class="board-with-ranks">
           <div class="board-labels board-labels-left" id="leftRanks"></div>
@@ -41,9 +45,9 @@
 
     <aside class="info-panel">
       <section class="info-card">
-        <h2>Game Info</h2>
+        <h2>Match Status</h2>
         <p id="messageDisplay" class="message-display">Select a piece to begin.</p>
-        <p class="helper-text">Legal moves are highlighted. Kings cannot move into check, and castling is fully supported.</p>
+        <p class="helper-text">Legal moves are highlighted, kings stay protected, and both castling sides are supported.</p>
       </section>
 
       <section class="info-card">
